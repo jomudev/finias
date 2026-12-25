@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Finias — Tus finanzas personales, claras y sin esfuerzo</title>
+  <meta name="description" content="Escanea facturas con IA, controla cuentas y tarjetas con fecha de corte y pago, automatiza suscripciones y exporta reportes compactos para cualquier LLM. Todo local en tu teléfono." />
+  <meta property="og:title" content="Finias — Tus finanzas personales, claras y sin esfuerzo" />
+  <meta property="og:description" content="Escaneo de facturas con Gemini, proyección de tarjetas de crédito, suscripciones automáticas y reportes de bajo consumo de tokens." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="Finias inicio">
+        <img src="assets/icon.png" alt="Logo de Finias" width="28" height="28" />
+        <span>Finias</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#funciones">Funciones</a>
+        <a href="#tarjetas">Tarjetas</a>
+        <a href="#reporte">Reporte IA</a>
+        <a href="#privacidad">Privacidad</a>
+      </nav>
+      <a href="#descargar" class="btn btn-sm btn-primary">Obtener</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow">iOS &amp; Android • Privacidad local</div>
+        <h1 class="display">
+          Tu dinero, en <span class="accent-text">perfecta calma.</span>
+        </h1>
+        <p class="lead">
+          Fotografía cualquier factura, controla tu saldo real después de tarjetas de crédito y genera reportes ultraligeros para cualquier IA. Sin registros interminables.
+        </p>
+        <div class="hero-cta">
+          <a href="#descargar" class="btn btn-lg btn-primary">Descargar Finias</a>
+          <a href="#funciones" class="btn btn-lg btn-ghost">Explorar funciones</a>
+        </div>
+
+        <!-- Minimal Device Preview -->
+        <div class="device-wrap" aria-hidden="true">
+          <div class="device">
+            <div class="device-island"></div>
+            <div class="device-screen">
+              <div class="screen-top">
+                <span class="screen-title">Finias</span>
+                <span class="screen-pill">Diciembre</span>
+              </div>
+
+              <div class="hero-balance-card">
+                <span class="micro-label">LIBRE REAL ESTE MES</span>
+                <div class="balance-amount">$1,248.50</div>
+                <div class="balance-bar">
+                  <span class="balance-fill"></span>
+                </div>
+                <div class="balance-meta">
+                  <span>Bancos: $2,100.00</span>
+                  <span>TC Próx.: $851.50</span>
+                </div>
+              </div>
+
+              <div class="mini-grid">
+                <div class="mini-card">
+                  <span class="mini-dot green"></span>
+                  <div>
+                    <div class="mini-label">Esenciales</div>
+                    <div class="mini-val">$612.30</div>
+                  </div>
+                </div>
+                <div class="mini-card">
+                  <span class="mini-dot amber"></span>
+                  <div>
+                    <div class="mini-label">Discrecional</div>
+                    <div class="mini-val">$239.20</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini-list">
+                <div class="mini-row">
+                  <span class="mini-icon">🛒</span>
+                  <div class="mini-row-text">
+                    <strong>Supermercado</strong>
+                    <span>Débito • Hoy</span>
+                  </div>
+                  <strong class="mini-row-amt">-$84.20</strong>
+                </div>
+                <div class="mini-row">
+                  <span class="mini-icon">💳</span>
+                  <div class="mini-row-text">
+                    <strong>Visa Oro ••4821</strong>
+                    <span>Pago máx. 05 Ene</span>
+                  </div>
+                  <strong class="mini-row-amt warn">$540.00</strong>
+                </div>
+                <div class="mini-row">
+                  <span class="mini-icon">↻</span>
+                  <div class="mini-row-text">
+                    <strong>Streaming Pack</strong>
+                    <span>Suscripción • Día 12</span>
+                  </div>
+                  <strong class="mini-row-amt">-$14.99</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Features -->
+    <section id="funciones" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Diseñada para quitarte el menor tiempo posible.</h2>
+          <p>Cada función existe para ahorrar pasos, evitar atrasos y mostrarte la verdad sobre tu dinero.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card bento-wide">
+            <div class="bento-badge">Visión con Gemini</div>
+            <h3>Escanea una factura. Olvídate de escribir.</h3>
+            <p>
+              Toma una foto o súbela desde tu galería. Finias desglosa comercio, fecha, impuestos y cada producto indicando si es esencial o discrecional.
+            </p>
+            <div class="chip-row" aria-label="Ejemplos de extracción">
+              <span class="chip">Comercio e ISV</span>
+              <span class="chip">Esencial vs. Discrecional</span>
+              <span class="chip">Descuento automático de saldo</span>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-badge amber">Cartera</div>
+            <h3>Cuentas y tarjetas conectadas.</h3>
+            <p>
+              Agrega tus cuentas bancarias, registra depósitos y enlaza tus tarjetas para que el saldo baje automáticamente en cada gasto.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-badge teal">Automatización</div>
+            <h3>Suscripciones sin capturas.</h3>
+            <p>
+              Configura cobros mensuales una sola vez. Finias los aplica cada mes sin duplicarlos y los incluye en tu proyección futura.
+            </p>
+          </article>
+
+          <article id="tarjetas" class="bento-card bento-wide highlight">
+            <div class="bento-badge warn">Corte &amp; Pago</div>
+            <h3>Sabe exactamente cuánto dinero no debes tocar.</h3>
+            <p>
+              Ingresa el día de corte y la fecha máxima de pago de cada tarjeta de crédito. Finias agrupa tus compras y suscripciones futuras en el mes exacto en que vencen para que nunca entres en mora.
+            </p>
+            <div class="projection-strip">
+              <div class="proj-item">
+                <span class="proj-month">Enero 2027</span>
+                <strong>$540.00</strong>
+                <span class="proj-sub">Visa ••4821 • En 12 días</span>
+              </div>
+              <div class="proj-item">
+                <span class="proj-month">Febrero 2027</span>
+                <strong>$311.50</strong>
+                <span class="proj-sub">Incluye 3 suscripciones</span>
+              </div>
+              <div class="proj-item safe">
+                <span class="proj-month">Estado</span>
+                <strong>Cubierto</strong>
+                <span class="proj-sub">Saldo suficiente en banco</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LLM Report Showcase -->
+    <section id="reporte" class="section section-alt">
+      <div class="container split">
+        <div class="split-copy">
+          <div class="bento-badge green">Bajo consumo de tokens</div>
+          <h2>Un reporte listo para cualquier IA.</h2>
+          <p>
+            Exporta tu estado financiero en un formato tabular compacto diseñado para gastar muy pocos tokens. Cópialo o compártelo con Gemini, ChatGPT o Claude y pídele cualquier plan, auditoría o presupuesto.
+          </p>
+          <ul class="check-list">
+            <li>Resumen de presupuesto, bancos y saldo libre real</li>
+            <li>Proyección de pagos de tarjetas y suscripciones</li>
+            <li>Contador estimado de tokens antes de copiar</li>
+          </ul>
+        </div>
+
+        <div class="code-window" role="region" aria-label="Ejemplo de reporte compacto">
+          <div class="code-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="code-name">finias-reporte.md</span>
+            <span class="token-pill">~140 tokens</span>
+          </div>
+          <pre><code># Finias|2026-12-25|USD|Mes actual
+presupuesto:1500|gastado:851.5|disp:648.5
+bancos:2100|comprometido_tc:540|libre_real:1560
+
+## Proyección Pagos TC
+2027-01|510|30|540|Visa ••4821 2027-01-05:540
+2027-02|281.5|30|311.5|Visa ••4821 2027-02-05:311.5
+
+## Categorías
+Súper|342|40%
+Restaurantes|156.5|18%
+Suscripciones|45|5%</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section id="privacidad" class="section">
+      <div class="container privacy-box">
+        <div class="privacy-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <h2>Tus finanzas se quedan contigo.</h2>
+        <p>
+          Sin cuentas obligatorias ni servidores propios guardando tu historial. Tus facturas, cuentas y tarjetas se almacenan localmente en tu dispositivo. Solo si agregas tu propia API Key de Gemini se envían imágenes cifradas por HTTPS para analizar tus recibos.
+        </p>
+        <a href="privacy.html" class="link-arrow">Leer política de privacidad →</a>
+      </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section id="descargar" class="section cta-section">
+      <div class="container cta-inner">
+        <img src="assets/icon.png" alt="Finias" width="76" height="76" class="cta-icon" />
+        <h2>Empieza a ver tu saldo real.</h2>
+        <p>Disponible próximamente en App Store y Google Play.</p>
+        <div class="hero-cta">
+          <a href="#" class="btn btn-lg btn-primary" aria-disabled="true" onclick="return false;">iOS • Próximamente</a>
+          <a href="#" class="btn btn-lg btn-ghost" aria-disabled="true" onclick="return false;">Android • Próximamente</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Finias</span>
+      <div class="footer-links">
+        <a href="privacy.html">Privacidad</a>
+        <a href="https://github.com/jomudev/finias" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
