@@ -9,15 +9,16 @@
   <meta property="og:title" content="Finias — Tus finanzas personales, claras y sin esfuerzo" />
   <meta property="og:description" content="Escaneo de facturas con Gemini, proyección de tarjetas de crédito, suscripciones automáticas y reportes de bajo consumo de tokens." />
   <meta property="og:type" content="website" />
-  <link rel="icon" type="image/png" href="assets/icon.png" />
-  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="canonical" href="https://jomudev.github.io/finias/" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
       <a href="#" class="brand" aria-label="Finias inicio">
-        <img src="assets/icon.png" alt="Logo de Finias" width="28" height="28" />
+        <img src="assets/icon-64.png" alt="Logo de Finias" width="28" height="28" decoding="async" />
         <span>Finias</span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
@@ -243,12 +244,12 @@ Suscripciones|45|5%</code></pre>
     <!-- Download CTA -->
     <section id="descargar" class="section cta-section">
       <div class="container cta-inner">
-        <img src="assets/icon.png" alt="Finias" width="76" height="76" class="cta-icon" />
+        <img src="assets/icon-192.png" alt="Finias" width="76" height="76" loading="lazy" decoding="async" class="cta-icon" />
         <h2>Empieza a ver tu saldo real.</h2>
         <p>Disponible próximamente en App Store y Google Play.</p>
         <div class="hero-cta">
-          <a href="#" class="btn btn-lg btn-primary" aria-disabled="true" onclick="return false;">iOS • Próximamente</a>
-          <a href="#" class="btn btn-lg btn-ghost" aria-disabled="true" onclick="return false;">Android • Próximamente</a>
+          <button type="button" class="btn btn-lg btn-primary" disabled>iOS • Próximamente</button>
+          <button type="button" class="btn btn-lg btn-ghost" disabled>Android • Próximamente</button>
         </div>
       </div>
     </section>

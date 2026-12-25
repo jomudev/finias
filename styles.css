@@ -150,10 +150,18 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
   border-radius: 999px;
   font-weight: 500;
   letter-spacing: -0.01em;
   transition: transform 0.16s ease, opacity 0.16s ease, background-color 0.16s ease;
+}
+
+.btn:disabled {
+  cursor: default;
+  opacity: 0.72;
 }
 
 .btn:active {
@@ -522,27 +530,42 @@ a {
   padding: 4px 10px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 14%, transparent);
-  color: var(--accent);
+  color: #0a6e4c;
+  @media (prefers-color-scheme: dark) {
+    color: #4ef0b5;
+  }
 }
 
 .bento-badge.amber {
   background: rgba(245, 133, 41, 0.14);
-  color: #e07619;
+  color: #9e4b06;
+  @media (prefers-color-scheme: dark) {
+    color: #ffb36b;
+  }
 }
 
 .bento-badge.teal {
   background: rgba(36, 173, 199, 0.14);
-  color: #168da4;
+  color: #0c6273;
+  @media (prefers-color-scheme: dark) {
+    color: #66d9ef;
+  }
 }
 
 .bento-badge.warn {
   background: rgba(242, 184, 31, 0.18);
-  color: #b78103;
+  color: #7d5700;
+  @media (prefers-color-scheme: dark) {
+    color: #ffd86b;
+  }
 }
 
 .bento-badge.green {
   background: color-mix(in srgb, var(--accent) 14%, transparent);
-  color: var(--accent);
+  color: #0a6e4c;
+  @media (prefers-color-scheme: dark) {
+    color: #4ef0b5;
+  }
 }
 
 .chip-row {
